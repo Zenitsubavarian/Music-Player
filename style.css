@@ -1,0 +1,104 @@
+body,html{
+  height: 100%;
+  width: 100%;
+  background-color: #19171a;
+}
+#img img{
+  width: 6%;
+  height:auto;
+  position: absolute;
+  top:0.6%
+}
+#banner{
+  width: 100%;
+  height: 16%;
+  background-color: #000000;
+}
+#textbeside{
+  text-align: center;
+  color: #ffffff;
+  font-size: 180px;
+  font-family: Baumans , 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  position:absolute;
+  left:7%;
+  top:0%
+}
+#template{
+  width: 30%;
+  height: 60%;
+  background-color: #39b11b;
+  align-items: center;
+  position: absolute;
+  right: 35%;
+  top:28%
+}
+#title{
+  height: 6%;
+  width: 30%;
+  background-color: #048343;
+  position: absolute;
+  top:28%;
+  right: 35%;
+}
+#cover {
+  height: 25%;
+  width: 13%;
+  background-color: #ffffff;
+  position: absolute;
+  top: 54%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Pure center */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden; /* Extra part crop ho jaaye */
+}
+
+#cover img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; /* Image ratio maintain */
+}
+#name{
+  color: #16011d;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  position: absolute;
+  top: 27%;
+  left: 36%;
+  word-spacing: 10px;
+  letter-spacing: 10px;
+}
+/* Container */
+.music-progress-container {
+  width: 100%;
+  max-width: 400px;
+  height: 8px;
+  background: #2a2a2a;
+  border-radius: 50px;
+  overflow: hidden;
+  position: absolute;
+  top:75%;
+  left: 41%;
+}
+
+/* Progress fill */
+.music-progress {
+  height: 100%;
+  background: linear-gradient(90deg, #2706e0, #00aeff, #00e70c);
+  background-size: 200% 100%;
+  border-radius: 50px;
+}
+
+/* Shimmer animation */
+@keyframes progressGlow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+.buttons{
+  font-size: 40px;
+  word-spacing: 100px;
+  position: absolute;
+  top: 80%;
+  left: 42%;
+}
